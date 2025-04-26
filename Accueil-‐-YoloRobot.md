@@ -4,6 +4,6 @@
 
 Découvrez notre équipe, nos contributions et notre bilan de projet :
 
-- [Équipe & Expérience Initiale](./Equipe-Experience-Initiale)
+- [Équipe & Expérience Initiale](./Équipe et Expérience Initiale  ‐ YoloRobot)
 - [Contributions de l'Équipe](./Contributions)
 - [Bilan & Autocritique](./Bilan-Autocritique)
