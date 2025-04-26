@@ -4,6 +4,6 @@
 
 Découvrez notre équipe, nos contributions et notre bilan de projet :
 
-- [Équipe & Expérience Initiale](./Equipe et Experience Initiale)
+- [Équipe & Expérience Initiale](./Équipe-&-Expérience-Initiale)
 - [Contributions de l'Équipe](./Contributions)
 - [Bilan & Autocritique](./Bilan-Autocritique)
