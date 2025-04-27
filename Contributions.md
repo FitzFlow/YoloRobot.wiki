@@ -6,8 +6,8 @@
 - Documentations: Documente la page wiki et le readme du projet
 
 ## **Joshua Martinoli**
-- Apprentissage : --
-- Contributions : --
+- Apprentissage : Découverte et apprentissage de l'utilisation de Unity et de la logique de développement d'expérience VR
+- Contributions : Recherche des fonctionnalités et assets que l'on à voulu utiliser, Fonctionnement complet de la logique d'une création d'une pizza par l'utilisateur et réaction de ces dernières.
 
 ## **Alexandre Bonefons**
 - Apprentissage : --
