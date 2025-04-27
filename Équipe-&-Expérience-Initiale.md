@@ -1,7 +1,7 @@
 | Membre                  | Expériences pertinentes du projet                                      |      Autres expériences                  | Liens annexes |
 |----------------------|---------------------------------------------------------------|------------------------------------------|--------------------
 | **Florian Ethève**   | Connaissance basique d'Unity, et en Game Engine en générale. Création de textures simple et mapping | Développement web, C/C++, Python, DevOps | [Github](https://github.com/FitzFlow) - [LinkedIn](https://www.linkedin.com/in/florian-eth%C3%A8ve-4aa095229/)      |
-| **Joshua Martinoli** | --                                                            | --                                       | [Github](https://github.com/JoshuaMrtl)            |Aucune connaissance en développement Unity et jeux vidéos 
+| **Joshua Martinoli** | --                                                            | --                                       | [Github](https://github.com/JoshuaMrtl)            | Aucune connaissance en développement Unity et jeux vidéos 
 | **Alexandre Bonefons** | --                                                          | --                                       | [Github](https://github.com/CallMeAl3x)            |
 | **Loïc Chayla**      | --                                                            | --                                       | [Github](https://github.com/LoicCh)            |
 
