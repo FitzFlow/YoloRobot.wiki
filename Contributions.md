@@ -1,7 +1,7 @@
 # Contributions de l'Équipe
 
 ## **Florian Ethève**
-- Apprentissage: Approfondissement de l'utilisation de la game engine Unity
+- Apprentissage: Approfondissement de l'utilisation de la game engine Unity, et découverte du développement en VR
 - Contributions: Contribution au développement (mapping) de la map du jeu, et des textures
 - Documentations: Documente la page wiki et le readme du projet
 
