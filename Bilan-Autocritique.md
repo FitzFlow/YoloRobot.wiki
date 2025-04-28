@@ -8,7 +8,7 @@
 ## ⚠️ Points à Améliorer
 
 - Ajouter plus d'éléments possible à ajouter sur une pizza
-- Fonctionnement de l'ajout d'ingrédient sur la pizza (Peu glitcher par moment) 
+- Fonctionnement de l'ajout d'ingrédient sur la pizza (Peu glitcher par moment)
 
 
 ## Si c'était à refaire ?
