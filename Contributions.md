@@ -16,6 +16,6 @@
 
 ## **Loïc Chayla**
 - **Apprentissage** : Approfondissement personnel sur Unity, notamment dans le cadre d'expériences VR et d'interactions utilisateur.
-- **Contributions** : Collaboration sur l'intégration et amélioration de fonctionnalités VR, participation à l'organisation du projet via Git.
+- **Contributions** : Principalement contribué à la logique du jeu ainsi qu'à la conception de niveaux et d'avancement.
 
 ---
